@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Máncora Nikkei Miami — Foodtruck peruano</title>
+  <meta name="description" content="Foodtruck de cocina peruana con esencia nikkei en Miami. Descubre nuestro menú, eventos y ubicación.">
+  <meta name="theme-color" content="#0D1B1E">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#inicio" aria-label="Inicio Máncora Nikkei Miami">
+        <img src="assets/logo.jpg" alt="Logo Máncora Nikkei Miami" loading="lazy">
+        <span>Máncora Nikkei Miami</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#menu-seccion">Menú</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="tag">Foodtruck peruano • Esencia nikkei</span>
+        <h1>Sabor peruano con <br/>esencia nikkei</h1>
+        <p class="lead">Máncora Nikkei Miami fusiona tradición peruana con técnica japonesa en una experiencia callejera sofisticada. Descubre nuestros platillos emblemáticos, ubicaciones y próximos eventos.</p>
+        <div class="cta">
+          <a class="btn" href="#menu-seccion">Descubre nuestro menú</a>
+          <span class="pill">Miami, FL</span>
+        </div>
+      </div>
+      <div class="logo-hero" aria-hidden="true">
+        <img src="assets/logo.jpg" alt="Logotipo Máncora">
+      </div>
+    </div>
+  </main>
+
+  <section id="nosotros" class="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">Nosotros</span>
+        <h2>Autenticidad peruana, estilo urbano</h2>
+        <p class="sub">Nacimos para llevar a las calles de Miami el espíritu de la costa peruana y la precisión nikkei. Nuestro menú celebra ingredientes frescos, técnicas cuidadas y una presentación elegante que respeta la tradición mientras abraza la innovación.</p>
+      </div>
+      <div class="about-card">
+        <p><strong>Nuestra esencia</strong></p>
+        <p>• Cocina peruana y nikkei con productos de temporada.</p>
+        <p>• Servicio cercano, rápido y cálido.</p>
+        <p>• Estética moderna inspirada en el océano Pacífico y Máncora.</p>
+        <p class="muted">No realizamos pedidos en línea: este sitio divulga nuestro servicio, menú y agenda.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu-seccion">
+    <div class="wrap">
+      <span class="eyebrow">Menú</span>
+      <h2>Platillos destacados</h2>
+      <p class="sub">Selección de sabores que representan nuestra fusión. Las fotografías son referenciales; consulta el tablero del foodtruck para opciones del día.</p>
+      <div class="cards" role="list">
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_1.jpg')" aria-hidden="true"></div>
+          <h3>Ceviche Clásico</h3>
+          <p>Pesca del día, leche de tigre cítrica, camote glaseado y choclo.</p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_2.jpg')" aria-hidden="true"></div>
+          <h3>Tiradito Nikkei</h3>
+          <p>Láminas de pescado, ají amarillo, ponzu ligero y sésamo tostado.</p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_3.jpg')" aria-hidden="true"></div>
+          <h3>Lomo Saltado</h3>
+          <p>Salteado de res con cebolla morada y tomate, reducción de soya y arroz.</p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_4.jpg')" aria-hidden="true"></div>
+          <h3>Roll Máncora</h3>
+          <p>Roll relleno de pesca blanca, palta y furikake, bañado en ají amarillo.</p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_5.jpg')" aria-hidden="true"></div>
+          <h3>Anticuchos</h3>
+          <p>Corazón marinado en ají panca, papines andinos y chimichurri.</p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="img" style="background-image:url('assets/menu_6.jpg')" aria-hidden="true"></div>
+          <h3>Chifa Street</h3>
+          <p>Arroz chaufa wok con verduras de estación y toques nikkei.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="wrap">
+      <span class="eyebrow">Galería</span>
+      <h2>Momentos y sabores</h2>
+      <div class="gallery" aria-label="Galería de imágenes">
+        <img src="assets/gallery_1.jpg" alt="Galería Máncora 1"><img src="assets/gallery_2.jpg" alt="Galería Máncora 2"><img src="assets/gallery_3.jpg" alt="Galería Máncora 3"><img src="assets/gallery_4.jpg" alt="Galería Máncora 4"><img src="assets/gallery_5.jpg" alt="Galería Máncora 5"><img src="assets/gallery_6.jpg" alt="Galería Máncora 6"><img src="assets/gallery_7.jpg" alt="Galería Máncora 7"><img src="assets/gallery_8.jpg" alt="Galería Máncora 8">
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="about">
+    <div class="wrap">
+      <span class="eyebrow">Ubicación</span>
+      <h2>¿Dónde estamos hoy?</h2>
+      <p class="sub">Síguenos en redes para ubicar el punto de servicio y los próximos eventos. Usamos un recorrido itinerante por diferentes barrios y ferias gastronómicas de Miami.</p>
+      <iframe class="mapbox" loading="lazy" title="Mapa de ubicación" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.083!2d-80.191788!3d25.761681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b69b5b2f!2sMiami!5e0!3m2!1ses!2sUS!4v1700000000000"></iframe>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <span class="eyebrow">Contacto</span>
+      <h2>Hablemos</h2>
+      <p class="sub">¿Quieres que Máncora esté en tu evento? Escríbenos y coordinamos. No tomamos pedidos por la web.</p>
+      <form id="contactForm" aria-label="Formulario de contacto">
+        <input type="text" name="nombre" placeholder="Nombre" required aria-label="Nombre">
+        <input type="email" name="email" placeholder="Email" required aria-label="Email">
+        <textarea name="mensaje" placeholder="Cuéntanos de tu evento" required aria-label="Mensaje"></textarea>
+        <button class="btn" type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div style="display:flex; align-items:center; gap:12px">
+        <img src="assets/logo.jpg" alt="Logo Máncora" width="36" height="36" style="border-radius:999px">
+        <div>
+          <strong>Máncora Nikkei Miami</strong><br>
+          <span class="muted">© 2025 Todos los derechos reservados</span>
+        </div>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
